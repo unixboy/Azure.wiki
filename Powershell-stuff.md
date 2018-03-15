@@ -29,3 +29,4 @@
 
 [Create a virtual machine using an existing managed OS disk with PowerShell](https://docs.microsoft.com/en-us/azure/virtual-machines/scripts/virtual-machines-windows-powershell-sample-create-vm-from-managed-os-disks)
 
+[Azure Login](https://stackoverflow.com/questions/37249623/how-to-login-without-prompt)
